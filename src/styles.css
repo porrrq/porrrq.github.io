@@ -127,7 +127,7 @@ strong{
   color: var(--emphasize-text) !important;
 }
 blockquote {
-  font-style: italic;
+  /* font-style: italic; */
   padding: 3px 20px;
   margin: 1rem;
   background-color: #EEE8DE;
